@@ -7,27 +7,27 @@
     {
       "SiteNome": "Pinterest",
       "SiteUrl": "https://br.pinterest.com",
-	  "SiteClassificacao": "OUTROS"
-	  "Update": false
+      "SiteClassificacao": "OUTROS",
+      "Update": false
     },
-	{
+    {
       "SiteNome": "Wikipedia",
       "SiteUrl": "https://pt.wikipedia.org/wiki/Wikip%C3%A9dia:P%C3%A1gina_principal",
-	  "SiteClassificacao": "OUTROS"
-	  "Update": false
+      "SiteClassificacao": "OUTROS",
+      "Update": false
     },
-	{
+    {
       "SiteNome": "MulherPelada",
-      "SiteUrl": "mulherpelada.blog.br",
-	  "SiteClassificacao": "PORNOGRAFIA"
-	  "Update": false
+      "SiteUrl": "https://mulherpelada.blog.br",
+      "SiteClassificacao": "PORNOGRAFIA",
+      "Update": false
     }
   ],
   "Programa_Struct": [
     {
       "ProgramaNome": "Snes9x",
       "ProgramaDescricao": "Emulador Snes9x",
-	  "Update": false
+      "Update": false
     }
   ]
 }
