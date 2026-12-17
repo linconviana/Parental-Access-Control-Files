@@ -27,7 +27,7 @@
     {
       "ProgramaNome": "Snes9x",
       "ProgramaDescricao": "Emulador Snes9x",
-	  "ProgramaTipo": "GAMES"
+	  "ProgramaTipo": "GAMES",
       "Update": false
     }
   ]
