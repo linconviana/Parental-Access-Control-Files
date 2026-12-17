@@ -1,5 +1,5 @@
 {
-  "Versao": "1.1",
+  "Versao": "1.2",
   "EmailPrincipal": "",
   "EmailSecundario": "",
   "UpdateDll": false,
@@ -7,11 +7,19 @@
     {
       "SiteNome": "Pinterest",
       "SiteUrl": "https://br.pinterest.com",
+	  "SiteClassificacao": "OUTROS"
 	  "Update": false
     },
 	{
       "SiteNome": "Wikipedia",
       "SiteUrl": "https://pt.wikipedia.org/wiki/Wikip%C3%A9dia:P%C3%A1gina_principal",
+	  "SiteClassificacao": "OUTROS"
+	  "Update": false
+    },
+	{
+      "SiteNome": "MulherPelada",
+      "SiteUrl": "mulherpelada.blog.br",
+	  "SiteClassificacao": "OUTROS"
 	  "Update": false
     }
   ],
