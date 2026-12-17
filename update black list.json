@@ -1,5 +1,5 @@
 {
-  "Versao": "1.2",
+  "Versao": "1.1",
   "EmailPrincipal": "",
   "EmailSecundario": "",
   "UpdateDll": false,
@@ -27,6 +27,7 @@
     {
       "ProgramaNome": "Snes9x",
       "ProgramaDescricao": "Emulador Snes9x",
+	  "ProgramaTipo": "GAMES"
       "Update": false
     }
   ]
