@@ -3,8 +3,62 @@
   "EmailPrincipal": "linconaj@gmail.com",
   "EmailSecundario": "ruberiasviana@gmail.com",
   "UpdateDll": false,
+<<<<<<< HEAD
   "Site_Struct": [   
   ],
   "Programa_Struct": [   
+=======
+  "Site_Struct": [
+    {
+      "SiteNome": "Pinterest",
+      "SiteUrl": "https://br.pinterest.com",
+      "Update": true,
+      "SiteClassificacao": "OUTROS"
+    },
+    {
+      "SiteNome": "Wikipedia",
+      "SiteUrl": "https://pt.wikipedia.org/wiki/Wikip%C3%A9dia:P%C3%A1gina_principal",
+      "Update": true,
+      "SiteClassificacao": "OUTROS"
+    },
+    {
+      "SiteNome": "MulherPelada",
+      "SiteUrl": "https://mulherpelada.blog.br",
+      "Update": true,
+      "SiteClassificacao": "PORNOGRAFIA"
+    },
+    {
+      "SiteNome": "Desoir IA",
+      "SiteUrl": "https://deep-nudes.com/pt",
+      "Update": true,
+      "SiteClassificacao": "PORNOGRAFIA"
+    },
+    {
+      "SiteNome": "Mulher Pelada",
+      "SiteUrl": "https://www.nudelas.com/tag/mulher-pelada",
+      "Update": true,
+      "SiteClassificacao": "PORNOGRAFIA"
+    },
+    {
+      "SiteNome": "Casada em fotos",
+      "SiteUrl": "https://www.soamadorasbr.com/casada-em-fotos-peladas-mostrando-a-bunda",
+      "Update": true,
+      "SiteClassificacao": "PORNOGRAFIA"
+    }
+  ],
+  "Programa_Struct": [
+    {
+      "ProgramaNome": "Snes9x",
+      "ProgramaDescricao": "Emulador Snes9x",
+      "Update": true,
+      "ProgramaTipo": "GAMES"
+    },
+    {
+      "ProgramaNome": "Project64",
+      "ProgramaDescricao": "Emulador Project64",
+      "Update": true,
+      "ProgramaTipo": "GAMES"
+    }
+>>>>>>> 254f209472d12d81e8938a1f3604db913f82b877
   ]
 }
