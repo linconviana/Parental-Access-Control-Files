@@ -2,7 +2,7 @@
   "Versao": "1.1",
   "EmailPrincipal": "linconaj@gmail.com",
   "EmailSecundario": "ruberiasviana@gmail.com",
-  "UpdateDll": false,
+  "UpdateDll": true,
   "Site_Struct": [
     {
       "SiteNome": "Pinterest",
