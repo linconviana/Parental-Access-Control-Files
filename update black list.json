@@ -1,8 +1,8 @@
 {
-  "Versao": "1.6",
+  "Versao": "1.7",
   "EmailPrincipal": "linconaj@gmail.com",
   "EmailSecundario": "ruberiasviana@gmail.com",
-  "UpdateDll": false,
+  "UpdateDll": true,
   "Site_Struct": [
     {
       "SiteNome": "Pinterest",
@@ -21,6 +21,26 @@
       "SiteUrl": "https://mulherpelada.blog.br",
       "SiteClassificacao": "PORNOGRAFIA",
       "Update": true
+    },
+	{
+      "SiteNome": "Desoir IA",
+      "SiteUrl": "https://deep-nudes.com/pt",
+      "SiteClassificacao": "PORNOGRAFIA",
+      "Update": false
+    }
+	,
+	{
+      "SiteNome": "Mulher Pelada",
+      "SiteUrl": "https://www.nudelas.com/tag/mulher-pelada",
+      "SiteClassificacao": "PORNOGRAFIA",
+      "Update": false
+    }
+	,
+	{
+      "SiteNome": "Casada em fotos",
+      "SiteUrl": "https://www.soamadorasbr.com/casada-em-fotos-peladas-mostrando-a-bunda",
+      "SiteClassificacao": "PORNOGRAFIA",
+      "Update": false
     }
   ],
   "Programa_Struct": [
@@ -28,6 +48,12 @@
       "ProgramaNome": "Snes9x",
       "ProgramaDescricao": "Emulador Snes9x",
       "Update": true,
+      "ProgramaTipo": "GAMES"
+    },
+	{
+      "ProgramaNome": "Project64",
+      "ProgramaDescricao": "Emulador Project64",
+      "Update": false,
       "ProgramaTipo": "GAMES"
     }
   ]

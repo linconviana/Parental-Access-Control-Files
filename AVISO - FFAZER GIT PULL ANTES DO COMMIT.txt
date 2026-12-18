@@ -1,0 +1,13 @@
+git status
+
+<<<<<<< HEAD
+Código da sua versão atual
+=======
+Código da outra versão
+>>>>>>> nome-da-branch
+
+git add .
+
+git commit -m "Resolve conflitos de merge"
+
+git push origin main
