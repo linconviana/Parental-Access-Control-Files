@@ -1,8 +1,8 @@
 {
-  "Versao": "1.0",
-  "EmailPrincipal": "linconaj@gmail.com",
+  "Versao": "1.1",
+  "EmailPrincipal": "parentalaccesscontrol@gmail.com",
   "EmailSecundario": "ruberiasviana@gmail.com",
-  "UpdateDll": false,
+  "UpdateDll": true,
   "Site_Struct": [ 
   
   ],
