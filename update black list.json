@@ -1,10 +1,10 @@
 ﻿{
-  "Versao": "1.2",
+  "Versao": "1.3",
   "EmailPrincipal": "parentalaccesscontrol@gmail.com",
   "EmailSecundario": "ruberiasviana@gmail.com",
   "UpdateDll": true,
   "DesligarPC": true,
-  "HorarioInicial" : "22:00:00",
+  "HorarioInicial" : "23:30:00",
   "HorarioFinal" : "07:00:00",
   "Site_Struct": [ 
   
